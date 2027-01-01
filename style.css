@@ -1,0 +1,27 @@
+@font-face{font-family:DM;src:url(dm.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--noir:#111113;--texte:#4b4b52;--trait:#e6e6ea;--fond:#fff;--voile:#f5f5f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--texte);font:450 18px/1.55 DM,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--noir);text-underline-offset:4px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid #7d8cf0;outline-offset:3px}
+h1,h2,h3{color:var(--noir);margin:0;text-wrap:balance;letter-spacing:-.045em;line-height:1.02;font-weight:780}
+h2{font-size:clamp(36px,5vw,62px)}
+h3{font-size:24px;letter-spacing:-.03em;line-height:1.15}
+p{margin:0;text-wrap:pretty}
+.large{width:min(1180px,100% - 48px);margin-inline:auto}
+.haut{position:absolute;inset:0 0 auto;z-index:5}
+.haut .large{display:flex;justify-content:space-between;align-items:center;height:84px}
+.marque{display:flex;gap:11px;align-items:center;color:var(--noir);font-weight:820;font-size:25px;letter-spacing:-.05em;text-decoration:none}
+.marque img{width:38px;height:38px;border-radius:10px}
+.bouton{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:58px;padding:0 28px;border-radius:99px;background:var(--noir);color:#fff;font-weight:680;font-size:18px;letter-spacing:-.02em;text-decoration:none;transition:transform .18s}
+.bouton:active{transform:scale(.97)}
+.bouton svg{width:21px;height:21px;fill:#fff;margin-top:-3px}
+.bouton.petit{min-height:44px;padding:0 20px;font-size:16px}
+footer{border-top:1px solid var(--trait);margin-top:120px}
+footer .large{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding:34px 0 44px;font-size:16px}
+footer .marque{margin-right:auto;font-size:21px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+@media(max-width:800px){.large{width:calc(100% - 40px)}body{font-size:17px}footer{margin-top:84px}footer .marque{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
